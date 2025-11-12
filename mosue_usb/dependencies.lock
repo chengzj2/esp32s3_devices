@@ -1,0 +1,17 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.3.1
+  tinyusb:
+    dependencies: []
+    source:
+      path: D:\work_code\ESP32_DEV\mosue_usb\components\tinyusb
+      type: local
+    version: 0.18.0~6
+direct_dependencies:
+- espressif/tinyusb
+- idf
+manifest_hash: 5a2bcc6fffd2f819db6290dca72c987ed16765dbee7fdf9cc83f4eab9ebafc11
+target: esp32s3
+version: 2.0.0

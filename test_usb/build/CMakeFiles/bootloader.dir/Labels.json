@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "D:/work_code/ESP32_DEV/test_usb/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

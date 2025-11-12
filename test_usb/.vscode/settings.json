@@ -1,0 +1,7 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.flashType": "UART",
+  "idf.espIdfPathWin": "d:\\esp32_vs\\v5.3.1\\esp-idf",
+  "idf.toolsPathWin": "d:\\esp32_vs\\.espressif",
+  "idf.pythonInstallPath": "d:\\esp32_vs\\.espressif\\tools\\idf-python\\3.11.2\\python.exe"
+}
